@@ -1,0 +1,2 @@
+// config package
+module.exports = {};

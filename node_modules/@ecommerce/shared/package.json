@@ -1,0 +1,9 @@
+{
+  "name": "@ecommerce/shared",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2",
+    "winston": "^3.13.0"
+  }
+}

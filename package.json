@@ -1,0 +1,13 @@
+{
+  "name": "ecommerce-microservices",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "start:gateway": "npm run start --workspace=services/api-gateway",
+    "dev:gateway": "npm run dev --workspace=services/api-gateway"
+  }
+}

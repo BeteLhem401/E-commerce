@@ -1,0 +1,2 @@
+// constants package
+module.exports = {};
